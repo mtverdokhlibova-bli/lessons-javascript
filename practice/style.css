@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(145deg, #f3ebd4, #40360d);
+    color: #f8f0df;
+}
+.card{
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #dfd66d;
+    background: #453a0e;
+    box-shadow: 0 20px 60px #f3e279;
+}
+.brand{
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #efdc79;
+}
+h1{
+    margin: 15px 0 5px 0;
+    font-size: 30px;
+}
+.subtitle{
+    color: #ecdebb;
+    margin: 0 0 25px;
+}
+.field{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+.terms{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.submit{
+    width: 100%;
+    padding: 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #ddd185;
+    color: #675c12;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submit:hover{
+    background: #93855a;
+}
