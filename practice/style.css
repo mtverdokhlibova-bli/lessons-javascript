@@ -44,8 +44,42 @@ label{
     font-size: 14px;
     margin-bottom: 10px;
 }
-
-
+input:not([type="checkbox"]){
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e6deaa;
+    border-radius: 10px;
+    background: #1c1b05;
+    color: #efe6c3;
+    font-size: 15px;
+}
+input::placeholder{
+    color: #8c7608;
+}
+input:focus-visible, button:focus-visible{
+    outline: 2px solid #8b5a2b;
+    outline-offset: 3px;
+}
+input:not([type="checkbox"]).invalid{
+    border-color: #e83b3b;
+    border-width: 2px;
+}
+input:not([type="checkbox"]).valid{
+    border-color: #8bb563;
+}
+input[type="checkbox"]{
+    accent-color: #8b5a2b;
+}
+input[type="checkbox"].invalid{
+    outline: 3px solid #e44848;
+}
+.error{
+    display: block;
+    min-height: 15px;
+    margin-top: 5px;
+    color: #e84b7c;
+    font-size: 12px;
+}
 .terms{
     display: flex;
     align-items: center;
@@ -64,4 +98,12 @@ label{
 }
 .submit:hover{
     background: #93855a;
+}
+#result{
+    color: #82e4a7;
+    font-size: 14px;
+    margin: 12px 0;
+}
+#result:empty{
+    display: none;
 }
